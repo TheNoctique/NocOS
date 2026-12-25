@@ -21,9 +21,20 @@ nocOS, Android tabanlı araç teyplerinin ana ekranını sade ve büyük yazıl�
 - CarPlay uygulamalarını (ZLink, TLink, CarLink vb.) ana ekrandan açma
 - Kartları ve uygulamaları taşıyarak kendi düzenini kurma
 
+### Dokunma hareketleri
+Ana ekranda:
+
+| Hareket | Ne yapar |
+|---|---|
+| İki parmakla sağa / sola | Ses |
+| İki parmakla yukarı / aşağı | Ekran parlaklığı |
+| Tek parmakla sola | Tüm uygulamalar |
+| Boş yere uzun basma | Ayarlar |
+| Boş yere çift dokunma | Ekran koruyucu |
+
 ### Kurulum
 1. Android 7.0 veya üstü bir cihaz gerekir.
-2. [Son sürümden](https://github.com/TheNoctique/NocOS/releases/latest) `NocOS_v1.0.apk` dosyasını indir ve teybe aktar.
+2. [Son sürümden](https://github.com/TheNoctique/NocOS/releases/latest) `NocOS_v1.1.apk` dosyasını indir ve teybe aktar.
 3. Dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver.
 4. nocOS'u aç ve kullanmak istediğin özelliklerin izinlerini ver.
 
@@ -40,7 +51,8 @@ nocOS, Android tabanlı araç teyplerinin ana ekranını sade ve büyük yazıl�
 Reklam ve üyelik yok. Kapak görselini bulmak için çalan şarkının adı iTunes ve YouTube'da aranır.
 
 ### Bilmen gerekenler
-- OBD, uygulamanın önceki sürümünde gerçek araçta kullanılıyor. Bu ilk herkese açık sürümdeki yeni bağlantı kodu ve CarPlay geçiş ekranı henüz araçta denenmedi; teybine göre farklı davranabilir.
+- OBD, uygulamanın önceki sürümünde gerçek araçta kullanılıyor. Herkese açık sürümdeki yeni bağlantı kodu ve CarPlay geçiş ekranı henüz araçta denenmedi; teybine göre farklı davranabilir.
+- Bazı teypler sesi kendi donanımından yönetir; bu cihazlarda ses hareketi çalışmayabilir.
 - Ekrandaki hız ve motor verileri bilgi amaçlıdır, aracın kendi göstergelerini esas al.
 - Arıza kodunu silmek arızayı gidermez. Silmeden önce kodları not et.
 - Ayarları araç dururken yap. Kullanım sorumluluğu sana aittir.
@@ -64,9 +76,20 @@ nocOS turns the home screen of Android car head units into a clean dashboard wit
 
 The app interface is in Turkish.
 
+### Touch gestures
+On the home screen:
+
+| Gesture | Action |
+|---|---|
+| Two fingers right / left | Volume |
+| Two fingers up / down | Screen brightness |
+| One finger left | All apps |
+| Long press on an empty area | Settings |
+| Double tap on an empty area | Screensaver |
+
 ### Installation
 1. You need a device with Android 7.0 or later.
-2. Download `NocOS_v1.0.apk` from the [latest release](https://github.com/TheNoctique/NocOS/releases/latest) and copy it to the head unit.
+2. Download `NocOS_v1.1.apk` from the [latest release](https://github.com/TheNoctique/NocOS/releases/latest) and copy it to the head unit.
 3. Open the file. If Android asks, allow installation from this source.
 4. Open nocOS and grant the permissions for the features you want to use.
 
@@ -83,7 +106,8 @@ The app interface is in Turkish.
 No ads and no account. To find cover art, the name of the current song is searched on iTunes and YouTube.
 
 ### Please note
-- OBD is in use in a real car with an earlier version of the app. The new connection code and the CarPlay transition screen in this first public release have not been tested in a car yet, and may behave differently on your head unit.
+- OBD is in use in a real car with an earlier version of the app. The new connection code and the CarPlay transition screen in the public release have not been tested in a car yet, and may behave differently on your head unit.
+- Some head units control the volume in their own hardware, so the volume gesture may not work on them.
 - Speed and engine data are for information only. Always rely on the car's own instruments.
 - Clearing a trouble code does not repair the fault. Write the codes down before you clear them.
 - Change settings only while parked. You use the app at your own risk.
