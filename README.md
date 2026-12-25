@@ -40,7 +40,7 @@ nocOS, Android tabanlı araç teyplerinin ana ekranını sade ve büyük yazıl�
 Reklam ve üyelik yok. Kapak görselini bulmak için çalan şarkının adı iTunes ve YouTube'da aranır.
 
 ### Bilmen gerekenler
-- Bu ilk sürüm. **OBD ve CarPlay özellikleri henüz gerçek araçta denenmedi**, teybine göre farklı davranabilir.
+- OBD, uygulamanın önceki sürümünde gerçek araçta kullanılıyor. Bu ilk herkese açık sürümdeki yeni bağlantı kodu ve CarPlay geçiş ekranı henüz araçta denenmedi; teybine göre farklı davranabilir.
 - Ekrandaki hız ve motor verileri bilgi amaçlıdır, aracın kendi göstergelerini esas al.
 - Arıza kodunu silmek arızayı gidermez. Silmeden önce kodları not et.
 - Ayarları araç dururken yap. Kullanım sorumluluğu sana aittir.
@@ -83,7 +83,7 @@ The app interface is in Turkish.
 No ads and no account. To find cover art, the name of the current song is searched on iTunes and YouTube.
 
 ### Please note
-- This is the first release. **OBD and CarPlay features have not been tested in a real car yet** and may behave differently on your head unit.
+- OBD is in use in a real car with an earlier version of the app. The new connection code and the CarPlay transition screen in this first public release have not been tested in a car yet, and may behave differently on your head unit.
 - Speed and engine data are for information only. Always rely on the car's own instruments.
 - Clearing a trouble code does not repair the fault. Write the codes down before you clear them.
 - Change settings only while parked. You use the app at your own risk.
