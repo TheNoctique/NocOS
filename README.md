@@ -6,6 +6,15 @@
 
 [Türkçe](#türkçe) · [English](#english)
 
+![nocOS demo](gorseller/demo.gif)
+
+| | |
+|---|---|
+| ![Ana ekran / Home screen](gorseller/ana-ekran.png) | ![Tüm uygulamalar / All apps](gorseller/uygulamalar.png) |
+| ![Duvar kağıtları / Wallpapers](gorseller/duvar-kagidi.png) | ![Saat ekranı / Clock screen](gorseller/saat-ekrani.png) |
+
+<sub>Görüntüler emülatörde, örnek sürüş verileriyle çekildi. · Recorded on an emulator with sample driving data.</sub>
+
 ---
 
 ## Türkçe
@@ -19,6 +28,7 @@ nocOS, Android tabanlı araç teyplerinin ana ekranını sade ve büyük yazıl�
 - Motor arıza kodlarını okuma ve silme
 - Müzik kartı: çalan şarkı, kapak görseli ve kontrol tuşları
 - CarPlay uygulamalarını (ZLink, TLink, CarLink vb.) ana ekrandan açma
+- 15 duvar kağıdı ve animasyonlu saat ekranı
 - Kartları ve uygulamaları taşıyarak kendi düzenini kurma
 
 ### Dokunma hareketleri
@@ -30,11 +40,11 @@ Ana ekranda:
 | İki parmakla yukarı / aşağı | Ekran parlaklığı |
 | Tek parmakla sola | Tüm uygulamalar |
 | Boş yere uzun basma | Ayarlar |
-| Boş yere çift dokunma | Ekran koruyucu |
+| Boş yere çift dokunma | Saat ekranı |
 
 ### Kurulum
 1. Android 7.0 veya üstü bir cihaz gerekir.
-2. [Son sürümden](https://github.com/TheNoctique/NocOS/releases/latest) `NocOS_v1.1.apk` dosyasını indir ve teybe aktar.
+2. [Son sürümden](https://github.com/TheNoctique/NocOS/releases/latest) `NocOS_v1.2.apk` dosyasını indir ve teybe aktar.
 3. Dosyayı aç. Android sorarsa bu kaynaktan yüklemeye izin ver.
 4. nocOS'u aç ve kullanmak istediğin özelliklerin izinlerini ver.
 
@@ -47,11 +57,14 @@ Ana ekranda:
 | Üstte gösterme | Kenardan kaydırma hareketi ve CarPlay geçiş ekranı |
 | Sistem ayarlarını değiştirme | Ekran parlaklığı |
 | Depolama | Cihazdaki görselleri okumak, örneğin kendi logon |
+| Bildirim gösterme | Mesafe sayılırken çıkan küçük bildirim |
 
-Reklam ve üyelik yok. Kapak görselini bulmak için çalan şarkının adı iTunes ve YouTube'da aranır.
+Yüklü uygulamaların listesi uygulama menüsü için okunur. Teyp açılınca GPS hazır olsun diye nocOS kendiliğinden başlar.
+
+Reklam ve üyelik yok. Kapak görselini bulmak için çalan şarkının adı Deezer, iTunes ve YouTube'da aranır.
 
 ### Bilmen gerekenler
-- OBD, uygulamanın önceki sürümünde gerçek araçta kullanılıyor. Herkese açık sürümdeki yeni bağlantı kodu ve CarPlay geçiş ekranı henüz araçta denenmedi; teybine göre farklı davranabilir.
+- Bu sürümün temel aldığı geliştirme sürümü gerçek araçta (NWD teyp, USB OBD adaptörü) kullanılıyor; motor verileri ve arıza kodu okuma orada çalıştı. v1.2'nin kendisi sadece emülatörde denendi. Bluetooth OBD bağlantısı ve arıza kodu silme bu kodla araçta henüz denenmedi. Teybine göre farklı davranabilir.
 - Bazı teypler sesi kendi donanımından yönetir; bu cihazlarda ses hareketi çalışmayabilir.
 - Ekrandaki hız ve motor verileri bilgi amaçlıdır, aracın kendi göstergelerini esas al.
 - Arıza kodunu silmek arızayı gidermez. Silmeden önce kodları not et.
@@ -72,6 +85,7 @@ nocOS turns the home screen of Android car head units into a clean dashboard wit
 - Read and clear engine trouble codes
 - Music card: current song, cover art and playback buttons
 - Open CarPlay apps (ZLink, TLink, CarLink and others) from the home screen
+- 15 wallpapers and an animated clock screen
 - Move cards and apps around to build your own layout
 
 The app interface is in Turkish.
@@ -85,11 +99,11 @@ On the home screen:
 | Two fingers up / down | Screen brightness |
 | One finger left | All apps |
 | Long press on an empty area | Settings |
-| Double tap on an empty area | Screensaver |
+| Double tap on an empty area | Clock screen |
 
 ### Installation
 1. You need a device with Android 7.0 or later.
-2. Download `NocOS_v1.1.apk` from the [latest release](https://github.com/TheNoctique/NocOS/releases/latest) and copy it to the head unit.
+2. Download `NocOS_v1.2.apk` from the [latest release](https://github.com/TheNoctique/NocOS/releases/latest) and copy it to the head unit.
 3. Open the file. If Android asks, allow installation from this source.
 4. Open nocOS and grant the permissions for the features you want to use.
 
@@ -102,11 +116,14 @@ On the home screen:
 | Display over other apps | Edge swipe gesture and CarPlay transition screen |
 | Modify system settings | Screen brightness |
 | Storage | Reading images on the device, such as your own logo |
+| Show notifications | The small notification while the distance is being counted |
 
-No ads and no account. To find cover art, the name of the current song is searched on iTunes and YouTube.
+The list of installed apps is read for the app menu. nocOS starts when the head unit boots, so that GPS is ready.
+
+No ads and no account. To find cover art, the name of the current song is searched on Deezer, iTunes and YouTube.
 
 ### Please note
-- OBD is in use in a real car with an earlier version of the app. The new connection code and the CarPlay transition screen in the public release have not been tested in a car yet, and may behave differently on your head unit.
+- The development version this release is based on is in use in a real car (NWD head unit, USB OBD adapter), where engine data and reading trouble codes worked. v1.2 itself has only been tested on an emulator. Bluetooth OBD and clearing trouble codes have not been tested in a car with this code yet. It may behave differently on your head unit.
 - Some head units control the volume in their own hardware, so the volume gesture may not work on them.
 - Speed and engine data are for information only. Always rely on the car's own instruments.
 - Clearing a trouble code does not repair the fault. Write the codes down before you clear them.
